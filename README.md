@@ -205,9 +205,9 @@ This repository provides a detailed analysis of cookie policies and consent prac
 
 ## 🔍 Purpose
 
-- Analyze common data collection practices based on TCF (Transparency and Consent Framework).
+- Analyze common data collection practices based on the TCF (Transparency and Consent Framework).
 - Identify potential **security and privacy risks**.
-- Document findings in **raw markdown** format for easy integration into technical and legal documentation.
+- Document findings in **raw Markdown ** format for easy integration into technical and legal documentation.
 - Recommend **mitigation strategies** and **privacy-first alternatives**.
 - Enable **education** and awareness in digital data rights.
 
