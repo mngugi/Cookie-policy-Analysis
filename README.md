@@ -233,7 +233,6 @@ README.md → Project overview and usage
 > **Note**: All security measures should comply with GDPR, CCPA, and other applicable data protection regulations.
 >
 ---
-
 ---
 
 ## 🛡️ Common Security Risks Identified
