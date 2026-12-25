@@ -224,15 +224,14 @@ This repository provides a detailed analysis of cookie policies and consent prac
 ---
 
 ## 📁 Project Structure
-/docs → Clean, structured markdown files
+/docs → Clean, structured Markdown files
 /policy-raw → Original unedited cookie policy excerpts
 /security-analysis → Risk breakdowns and mitigation strategies
 /compliance-checks → Cross-referencing with GDPR & related frameworks
 README.md → Project overview and usage
 
 > **Note**: All security measures should comply with GDPR, CCPA, and other applicable data protection regulations.
->
----
+
 ---
 
 ## 🛡️ Common Security Risks Identified
